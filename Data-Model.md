@@ -1,1 +1,1 @@
-ER graph is below![](file:///Users/airwave/Desktop/ER_Graph.png)
+![](images/ER_Graph.png)ER graph is below![](file:///Users/airwave/Desktop/ER_Graph.png)
