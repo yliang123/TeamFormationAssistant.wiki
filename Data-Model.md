@@ -1,1 +1,1 @@
-![](images/ER_Graph.png)ER graph is below![](file:///Users/airwave/Desktop/ER_Graph.png)
+![](https://github.com/yliang123/TeamFormationAssistant/blob/master/images/ER_Graph.png)
