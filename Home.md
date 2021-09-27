@@ -8,8 +8,11 @@ Build an assistant which will take the project requirements, team members availa
 ## Project Objectives
 
 ➢ Design a form for the user to enter data
+
 ➢ Design a dashboard to showcase the generated team assignments
+
 ➢ Create and Manage a database with team members, Projects, Assignments data.
+
 ➢ Write an algorithm which will take the project requirements, team members availability, skill level, tools preferred, etc. as input and assigns the members for the new team.
 
 ## How we plan to carry out the project
