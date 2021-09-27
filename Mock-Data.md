@@ -10,7 +10,7 @@ node mock_data.js <numMembers> <numProjects>
 
 ### Implementation
 
-Part of the mocking process is determining the number of team members the project will require. As such, a corresponding number of requirements will automatically be created for each project.
+Part of the mocking process is determining the number of team members the project will require. As such, a corresponding number of requirements will automatically be created for each project. Also, the mocking process could create data cases of jobs and applications.
 
 A few notes on the implementation:
 
