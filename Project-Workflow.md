@@ -1,1 +1,0 @@
-You can click [here](https://github.com/lokesh45/TeamFormationAssistant/wiki/Project-Workflow) to view the workflow.
