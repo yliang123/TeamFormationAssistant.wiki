@@ -3,17 +3,17 @@
 
 ## Problem Statement
 
-Build an assistant which will take the project requirements, team members availability, skill level, tools preferred, etc. as input and assigns the members for the new team. 
+Build an assistant for project management(which will take the project requirements, team members availability, skill level, tools preferred, etc. as input and assigns the employees for projects) & job management(which allows users to apply to jobs and manager to review the applications or audit applications automatically by Machine Learning algorithm).
 
 ## Project Objectives
 
-➢ Design a form for the user to enter data
+➢ Design a form for the manager to enter projects requirements & new jobs information.
 
-➢ Design a dashboard to showcase the generated team assignments
+➢ Design a dashboard to showcase the generated projects assignments & jobs assignments .
 
-➢ Create and Manage a database with team members, Projects, Assignments data.
+➢ Create and Manage a database with employees, Projects, Assignments data.
 
-➢ Write an algorithm which will take the project requirements, team members availability, skill level, tools preferred, etc. as input and assigns the members for the new team.
+➢ Write an algorithm which will take the project requirements, team members availability, skill level, tools preferred, etc. as input and assigns the applicants for new jobs and employees for the new projects.
 
 ## How we plan to carry out the project
 
