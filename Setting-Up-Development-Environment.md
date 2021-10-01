@@ -20,3 +20,9 @@ Some useful commands
  `docker ps` -> this will give you the container name
 
 ` docker exec -it <container-name> bash `
+## preconfigured account
+username:admin      password:123456
+
+username:manager    Password:123456
+
+username:yliang     password:1234556
